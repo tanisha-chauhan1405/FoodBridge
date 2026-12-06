@@ -80,13 +80,13 @@
       { id: 'demo-donor-2', name: 'Ritika Verma', organization: 'Daily Crust Bakery', email: 'bakery@foodbridge.demo', phone: '9876512345', city: 'Ghaziabad', role: 'donor', password: 'demo123' }
     ];
     appData.donations = [
-        { id: 'food-101', donorId: 'demo-donor', donorName: 'Aarav Mehta', donorOrg: 'Harvest Table Kitchen', title: 'Vegetable biryani boxes', category: 'Prepared meals', quantity: 24, unit: 'plates', servings: 24, pickupAddress: 'Sector 18 Market, Noida', city: 'Noida', pickupFrom: localDateTime(0.5), pickupUntil: localDateTime(3), description: 'Freshly prepared vegetable biryani packed in individual food-grade containers. Contains rice, mixed vegetables and mild spices.', image: images.biryani, status: 'available', createdAt: seededAt },
-        { id: 'food-102', donorId: 'demo-donor-2', donorName: 'Ritika Verma', donorOrg: 'Daily Crust Bakery', title: 'Assorted bread & buns', category: 'Bakery', quantity: 18, unit: 'packets', servings: 18, pickupAddress: 'Vaishali Sector 4, Ghaziabad', city: 'Ghaziabad', pickupFrom: localDateTime(1), pickupUntil: localDateTime(5), description: 'A mix of fresh whole-wheat loaves, dinner rolls and buns from today’s bakery batch.', image: images.bread, status: 'available', createdAt: seededAt },
-        { id: 'food-103', donorId: 'demo-donor', donorName: 'Aarav Mehta', donorOrg: 'Harvest Table Kitchen', title: 'Rice & dal lunch combo', category: 'Rice & grains', quantity: 12, unit: 'kg', servings: 30, pickupAddress: 'Sector 62, Noida', city: 'Noida', pickupFrom: localDateTime(0.25), pickupUntil: localDateTime(2.5), description: 'A simple, nourishing lunch combo packed separately. Please bring reusable crates for collection.', image: images.rice, status: 'available', createdAt: seededAt },
-        { id: 'food-104', donorId: 'demo-donor-2', donorName: 'Ritika Verma', donorOrg: 'Daily Crust Bakery', title: 'Seasonal fruit baskets', category: 'Fruits & vegetables', quantity: 9, unit: 'kg', servings: 18, pickupAddress: 'Indirapuram Habitat Centre, Ghaziabad', city: 'Ghaziabad', pickupFrom: localDateTime(1.5), pickupUntil: localDateTime(6), description: 'A selection of ripe bananas, apples, oranges and seasonal fruit. Please inspect before distribution.', image: images.fruit, status: 'available', createdAt: seededAt },
-        { id: 'food-105', donorId: 'demo-donor', donorName: 'Aarav Mehta', donorOrg: 'Harvest Table Kitchen', title: 'Fresh sandwich platter', category: 'Prepared meals', quantity: 30, unit: 'pieces', servings: 30, pickupAddress: 'Sector 50, Noida', city: 'Noida', pickupFrom: localDateTime(2), pickupUntil: localDateTime(5), description: 'Vegetarian sandwiches with cucumber, tomato and cheese. Kept chilled; collect in an insulated bag.', image: images.sandwich, status: 'available', createdAt: seededAt },
-        { id: 'food-106', donorId: 'demo-donor-2', donorName: 'Ritika Verma', donorOrg: 'Daily Crust Bakery', title: 'Vegetable curry & rice trays', category: 'Prepared meals', quantity: 20, unit: 'servings', servings: 20, pickupAddress: 'Crossings Republik, Ghaziabad', city: 'Ghaziabad', pickupFrom: localDateTime(0.75), pickupUntil: localDateTime(4), description: 'Mild mixed-vegetable curry with steamed rice in sealed meal trays.', image: images.curry, status: 'available', createdAt: seededAt }
-      ];
+      { id: 'food-101', donorId: 'demo-donor', donorName: 'Aarav Mehta', donorOrg: 'Harvest Table Kitchen', title: 'Vegetable biryani boxes', category: 'Prepared meals', quantity: 24, unit: 'plates', servings: 24, pickupAddress: 'Sector 18 Market, Noida', city: 'Noida', pickupFrom: localDateTime(0.5), pickupUntil: localDateTime(3), description: 'Freshly prepared vegetable biryani packed in individual food-grade containers. Contains rice, mixed vegetables and mild spices.', image: images.biryani, status: 'available', createdAt: seededAt },
+      { id: 'food-102', donorId: 'demo-donor-2', donorName: 'Ritika Verma', donorOrg: 'Daily Crust Bakery', title: 'Assorted bread & buns', category: 'Bakery', quantity: 18, unit: 'packets', servings: 18, pickupAddress: 'Vaishali Sector 4, Ghaziabad', city: 'Ghaziabad', pickupFrom: localDateTime(1), pickupUntil: localDateTime(5), description: 'A mix of fresh whole-wheat loaves, dinner rolls and buns from today’s bakery batch.', image: images.bread, status: 'available', createdAt: seededAt },
+      { id: 'food-103', donorId: 'demo-donor', donorName: 'Aarav Mehta', donorOrg: 'Harvest Table Kitchen', title: 'Rice & dal lunch combo', category: 'Rice & grains', quantity: 12, unit: 'kg', servings: 30, pickupAddress: 'Sector 62, Noida', city: 'Noida', pickupFrom: localDateTime(0.25), pickupUntil: localDateTime(2.5), description: 'A simple, nourishing lunch combo packed separately. Please bring reusable crates for collection.', image: images.rice, status: 'available', createdAt: seededAt },
+      { id: 'food-104', donorId: 'demo-donor-2', donorName: 'Ritika Verma', donorOrg: 'Daily Crust Bakery', title: 'Seasonal fruit baskets', category: 'Fruits & vegetables', quantity: 9, unit: 'kg', servings: 18, pickupAddress: 'Indirapuram Habitat Centre, Ghaziabad', city: 'Ghaziabad', pickupFrom: localDateTime(1.5), pickupUntil: localDateTime(6), description: 'A selection of ripe bananas, apples, oranges and seasonal fruit. Please inspect before distribution.', image: images.fruit, status: 'available', createdAt: seededAt },
+      { id: 'food-105', donorId: 'demo-donor', donorName: 'Aarav Mehta', donorOrg: 'Harvest Table Kitchen', title: 'Fresh sandwich platter', category: 'Prepared meals', quantity: 30, unit: 'pieces', servings: 30, pickupAddress: 'Sector 50, Noida', city: 'Noida', pickupFrom: localDateTime(2), pickupUntil: localDateTime(5), description: 'Vegetarian sandwiches with cucumber, tomato and cheese. Kept chilled; collect in an insulated bag.', image: images.sandwich, status: 'available', createdAt: seededAt },
+      { id: 'food-106', donorId: 'demo-donor-2', donorName: 'Ritika Verma', donorOrg: 'Daily Crust Bakery', title: 'Vegetable curry & rice trays', category: 'Prepared meals', quantity: 20, unit: 'servings', servings: 20, pickupAddress: 'Crossings Republik, Ghaziabad', city: 'Ghaziabad', pickupFrom: localDateTime(0.75), pickupUntil: localDateTime(4), description: 'Mild mixed-vegetable curry with steamed rice in sealed meal trays.', image: images.curry, status: 'available', createdAt: seededAt }
+    ];
     appData.requests = [];
   }
 
@@ -138,7 +138,7 @@
             </div>
         </div>
     `;
-}
+  }
   function initials(name = 'User') {
     return name.trim().split(/\s+/).slice(0, 2).map(part => part[0]?.toUpperCase() || '').join('') || 'U';
   }
@@ -352,13 +352,13 @@
       const food = donations.find(item => item.id === request.donationId);
       if (!food) return '';
       const requester = getUsers().find(
-    person => person.id === request.requesterId
-);
+        person => person.id === request.requesterId
+      );
 
-const contact = requester &&
-    ['pending', 'approved', 'completed'].includes(request.status)
-    ? contactCard(requester, 'NGO Contact Information')
-    : '';
+      const contact = requester &&
+        ['pending', 'approved', 'completed'].includes(request.status)
+        ? contactCard(requester, 'NGO Contact Information')
+        : '';
       const buttons = request.status === 'pending' ? `<div class="request-actions"><button class="btn btn-primary" data-action="approve-request" data-id="${request.id}">Accept pickup</button><button class="btn btn-danger" data-action="decline-request" data-id="${request.id}">Decline</button></div>` : `<div class="request-actions"><span class="status-pill ${statusClass(request.status)}">${statusLabel(request.status)}</span></div>`;
       return `<article class="request-item"><img src="${escapeHtml(imageFor(food))}" alt=""><div class="request-info"><h3>${escapeHtml(food.title)}</h3><p><b>${escapeHtml(request.requesterOrg || request.requesterName)}</b> · ${Number(food.servings || 0)} servings · ${niceDate(request.createdAt, true)}</p><p>${escapeHtml(request.message || 'No additional message.')}</p></div>${buttons}${contact}</article>`;
     }).join('');
@@ -374,13 +374,13 @@ const contact = requester &&
       const food = donations.find(item => item.id === request.donationId);
       if (!food) return '';
       const donor = getUsers().find(
-    person => person.id === request.donorId
-);
+        person => person.id === request.donorId
+      );
 
-const contact = donor &&
-    ['pending', 'approved', 'completed'].includes(request.status)
-    ? contactCard(donor, 'Food Donor Contact Information')
-    : '';
+      const contact = donor &&
+        ['pending', 'approved', 'completed'].includes(request.status)
+        ? contactCard(donor, 'Food Donor Contact Information')
+        : '';
       const action = request.status === 'approved' ? `<div class="request-actions"><button class="btn btn-primary" data-action="mark-collected" data-id="${request.id}">Mark as collected</button></div>` : `<div class="request-actions"><span class="status-pill ${statusClass(request.status)}">${statusLabel(request.status)}</span></div>`;
       return `<article class="request-item"><img src="${escapeHtml(imageFor(food))}" alt=""><div class="request-info"><h3>${escapeHtml(food.title)}</h3><p>Donor: <b>${escapeHtml(food.donorOrg || food.donorName)}</b> · ${escapeHtml(food.city)}</p><p>Pickup: ${niceDate(food.pickupFrom, true)} – ${niceDate(food.pickupUntil, true)}</p></div>${action}${contact}</article>`;
     }).join('');
@@ -414,15 +414,15 @@ const contact = donor &&
     if (!grid) return;
 
     const items = getDonations()
-        .filter(item => item.status === 'available')
-        .slice(0, 3);
+      .filter(item => item.status === 'available')
+      .slice(0, 3);
 
     grid.innerHTML = items.map(item => {
-        const fallbackImage = /biryani/i.test(item.title)
-            ? images.biryani
-            : images.meal;
+      const fallbackImage = /biryani/i.test(item.title)
+        ? images.biryani
+        : images.meal;
 
-        return `
+      return `
             <article class="preview-food-card">
                 <div class="preview-food-image">
                     <img
@@ -450,7 +450,7 @@ const contact = donor &&
             </article>
         `;
     }).join('');
-}
+  }
 
   function openModal(content) {
     modalContent.innerHTML = content;
@@ -497,19 +497,27 @@ const contact = donor &&
     showApp('dashboard');
   }
 
-  function handleSignup(form) {
+  
+function handleSignup(form) {
     const data = new FormData(form);
     const values = Object.fromEntries(data.entries());
     const email = String(values.email || '').trim().toLowerCase();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return toast('Please enter a valid email address.', 'error');
-    if (String(values.password || '').length < 8) return toast('Use a password with at least 8 characters.', 'error');
-    if (getUsers().some(item => item.email.toLowerCase() === email)) return toast('An account with this email already exists.', 'error');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
+        return toast('Please enter a valid email address.', 'error');
+          // Phone number validation
+    const phone = String(values.phone || '').trim();
+    if (!/^[6-9]\d{9}$/.test(phone))
+        return toast('Please enter a valid 10-digit mobile number.', 'error');
+    if (String(values.password || '').length < 8)
+        return toast('Use a password with at least 8 characters.', 'error');
+    if (getUsers().some(item => item.email.toLowerCase() === email))
+        return toast('An account with this email already exists.', 'error');
     const user = {
       id: uid('user'),
       name: String(values.name || '').trim(),
       organization: String(values.organization || '').trim(),
       email,
-      phone: String(values.phone || '').trim(),
+      phone,
       city: String(values.city || '').trim(),
       role: values.role,
       password: String(values.password)
@@ -519,7 +527,8 @@ const contact = donor &&
     write(STORE.session, { userId: user.id });
     toast('Your FoodBridge account is ready. Welcome!');
     showApp('dashboard');
-  }
+}
+
 
   function handlePostFood(form) {
     const user = getCurrentUser();
