@@ -641,7 +641,7 @@ function handleSignup(form) {
 
   function closeMobileSidebar() { $('#sidebar')?.classList.remove('open'); }
 
-  // Click actions are delegated so dynamically rendered buttons also work.
+ 
   document.addEventListener('click', event => {
     const actionNode = event.target.closest('[data-action]');
     if (!actionNode) return;
@@ -735,21 +735,12 @@ function handleSignup(form) {
       if (nextSearch) { nextSearch.focus(); nextSearch.setSelectionRange(cursor, cursor); }
       appView.scrollTop = start;
     }
-    if (event.target.id === 'globalSearch') {
-      browseSearch = event.target.value;
-      if (getCurrentUser()) renderView('browse');
-      const search = $('#browseSearch');
-      if (search) { search.value = browseSearch; search.focus(); }
-    }
   });
 
   $('#sidebarToggle')?.addEventListener('click', () => $('#sidebar').classList.toggle('open'));
   $('#modalBackdrop')?.addEventListener('click', event => { if (event.target === modalBackdrop) closeModal(); });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape') { closeModal(); closeMobileSidebar(); }
-    if (event.key === '/' && getCurrentUser() && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) {
-      event.preventDefault(); $('#globalSearch')?.focus();
-    }
   });
   $('#publicMenuBtn')?.addEventListener('click', () => {
     const nav = $('#siteNav');
